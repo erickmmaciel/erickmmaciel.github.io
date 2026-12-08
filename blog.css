@@ -455,3 +455,19 @@
   .article-header--service .article-meta { margin-bottom: 14px; }
   .article-header--service .article-title { margin-bottom: 16px; }
 }
+
+/* Sub-bullets dentro dos pilares numerados */
+.article-content ol .pillar-points { margin: 6px 0 0 0; }
+.article-content ol .pillar-points li {
+  counter-increment: none;
+  font-size: 16px;
+  line-height: 1.6;
+  padding: 3px 0 3px 22px;
+  border-bottom: none;
+}
+.article-content ol .pillar-points li::before {
+  content: "—";
+  font-family: inherit;
+  font-size: 14px;
+  top: 3px;
+}
