@@ -391,3 +391,67 @@
   .post-card-arrow { display: none; }
   .article-cta { padding: 32px 24px; }
 }
+
+/* ── Páginas de serviço: CTAs e bloco de prova ── */
+.hero-cta-support {
+  margin-top: 20px;
+  font-size: 16px;
+  line-height: 1.55;
+  color: var(--ink);
+  max-width: 620px;
+}
+.article-header--service { padding-top: clamp(24px, 3vw, 40px); }
+.article-header--service .article-meta { margin-bottom: 16px; }
+.article-header--service .article-title { margin-bottom: 18px; }
+.hero-cta { margin-top: 28px; max-width: 620px; }
+.hero-cta-micro {
+  margin-top: 16px;
+  font-size: 13px;
+  line-height: 1.55;
+  color: var(--ink-muted);
+}
+.hero-cta-proof {
+  margin-top: 14px;
+  padding-top: 14px;
+  border-top: 1px solid var(--rule);
+  font-family: var(--mono);
+  font-size: 11px;
+  line-height: 1.7;
+  letter-spacing: 0.04em;
+  color: var(--ink-muted);
+}
+.article-content .case-list { grid-template-columns: 1fr; margin-top: 32px; }
+.article-content .case-claim {
+  font-size: clamp(26px, 3.4vw, 36px);
+  line-height: 1.15;
+  color: var(--accent);
+  margin: 14px 0 10px;
+}
+.article-content .case-desc { font-size: 16px; line-height: 1.6; margin-bottom: 0; }
+.article-content .case-result {
+  font-size: 15px;
+  line-height: 1.6;
+  margin: 16px 0 0;
+  padding-top: 14px;
+  border-top: 1px solid var(--rule);
+}
+.article-content .case-result strong { font-style: normal; color: var(--accent); }
+.article-content .case-note { font-size: 11px; line-height: 1.6; margin: 20px 0 0; }
+.inline-cta { margin: 36px 0 8px; }
+.article-content .inline-cta-line {
+  font-family: var(--serif);
+  font-style: italic;
+  font-size: clamp(19px, 2.4vw, 24px);
+  line-height: 1.35;
+  color: var(--ink);
+  margin-bottom: 18px;
+}
+.article-content .steps-note { font-size: 15px; color: var(--ink-muted); }
+@media (max-width: 640px) {
+  .hero-cta .btn-primary, .inline-cta .btn-primary { width: 100%; justify-content: space-between; padding: 16px 20px; }
+  .hero-cta { margin-top: 20px; }
+  .hero-cta-support { margin-top: 14px; font-size: 15px; }
+  .article-header--service { padding-top: 28px; }
+  .article-header--service .article-meta { margin-bottom: 14px; }
+  .article-header--service .article-title { margin-bottom: 16px; }
+}
