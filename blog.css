@@ -296,6 +296,7 @@
   border-bottom: 1px solid var(--rule-soft);
 }
 .related-posts ul li:last-child { border-bottom: none; }
+.article-content .related-posts ul li::before { content: none; }
 .related-posts ul li a {
   font-size: 15px;
   color: var(--ink);
