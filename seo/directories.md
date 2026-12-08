@@ -29,7 +29,7 @@ Prioridade: diretórios com autoridade + relevância ao nicho. Evitar diretório
 
 ### 5. Econodata / Apontador / listagens de empresas BR
 - Por quê: citações (NAP) consistentes reforçam a entidade "Erick Maciel Marketing LTDA". Baixo esforço.
-- Garantir NAP idêntico ao do site: Erick Maciel Marketing LTDA · Av. Getúlio Vargas, 715, Apto 102, Centro, Santo Ângelo/RS, 98801-703 · WhatsApp +55 (55) 9 2000-2140 · contato@erick2m.com
+- Garantir NAP idêntico ao do site: Erick Maciel Marketing LTDA · Centro, Santo Ângelo/RS, 98801-703 · WhatsApp +55 (55) 9 2000-2140 · contato@erick2m.com
 
 ## Como medir
 Após cadastrar, registrar aqui a data e a URL do perfil. Checar no próximo export do GSC se aparecem impressões por marca ("2m marketing") e se há tráfego de referência.
