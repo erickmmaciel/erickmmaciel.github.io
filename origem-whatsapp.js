@@ -13,6 +13,8 @@
   try {
     var params = new URLSearchParams(window.location.search);
     var origem = ler();
+    // Chegada nova com UTM ou click id: zera a origem anterior (último toque)
+    if (params.get('utm_source') || params.get('gclid') || params.get('fbclid')) origem = {};
     ['utm_source', 'utm_medium', 'utm_campaign', 'utm_term', 'utm_content', 'gclid', 'fbclid'].forEach(function (k) {
       var v = params.get(k);
       if (v) origem[k] = v;
