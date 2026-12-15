@@ -54,7 +54,7 @@
     '<label for="fc-tel">WhatsApp</label>' +
     '<input id="fc-tel" name="telefone" type="tel" autocomplete="tel" placeholder="(55) 99999-9999" required>' +
     '<div class="fc-hp" aria-hidden="true"><input name="website" tabindex="-1" autocomplete="off"></div>' +
-    '<label class="fc-chk"><input type="checkbox" name="consentimento" required>' +
+    '<label class="fc-chk"><input type="checkbox" name="consentimento" required checked>' +
     '<span>Concordo em ter meus dados tratados para contato sobre os serviços, conforme a <a href="/privacidade/" target="_blank" rel="noopener">política de privacidade</a>.</span></label>' +
     '<div class="fc-err" role="alert"></div>' +
     '<button type="submit" class="fc-go">Enviar</button>' +
