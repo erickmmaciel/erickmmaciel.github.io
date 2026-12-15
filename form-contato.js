@@ -163,7 +163,7 @@
         if (x.s === 422) throw { msg: 'Confira os dados: ' + (x.j.erro || 'valores inválidos') + '.' };
         if (!x.j.ok) throw {};
         var og = origem(), dg = tel.replace(/\D/g, '');
-        if (dg.length <= 11) dg = '55' + dg;
+        if (!/^55/.test(dg) || dg.length <= 11) dg = '55' + dg;
         var gcl = og.gclid || ''; try { gcl = gcl || localStorage.getItem('gclid') || ''; } catch (e2) {}
         push('generate_lead', {
           lead_faixa: faixa, lead_qualificado: !!x.j.qualificado,
