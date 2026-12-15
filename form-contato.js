@@ -162,7 +162,17 @@
       .then(function (x) {
         if (x.s === 422) throw { msg: 'Confira os dados: ' + (x.j.erro || 'valores inválidos') + '.' };
         if (!x.j.ok) throw {};
-        push('generate_lead', { lead_faixa: faixa, lead_qualificado: !!x.j.qualificado });
+        var og = origem(), dg = tel.replace(/\D/g, '');
+        if (dg.length <= 11) dg = '55' + dg;
+        var gcl = og.gclid || ''; try { gcl = gcl || localStorage.getItem('gclid') || ''; } catch (e2) {}
+        push('generate_lead', {
+          lead_faixa: faixa, lead_qualificado: !!x.j.qualificado,
+          lead_event_id: 'lead_' + Date.now() + '_' + Math.random().toString(36).slice(2, 8),
+          lead_email: email.toLowerCase(), lead_phone: dg,
+          lead_gclid: gcl, lead_fbclid: og.fbclid || '', lead_fbc: og.fbc || '', lead_fbp: og.fbp || '',
+          lead_utm_source: og.utm_source || '', lead_utm_medium: og.utm_medium || '',
+          lead_utm_campaign: og.utm_campaign || '', lead_utm_term: og.utm_term || '', lead_utm_content: og.utm_content || ''
+        });
         wrap.hidden = true;
         if (x.j.qualificado) {
           okEl.hidden = false;
